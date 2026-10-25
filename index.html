@@ -1,428 +1,500 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Sanjana Admane's portfolio featuring projects, technical skills, achievements and internships.">
     <title>Sanjana Admane | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <!-- ================= HEADER ================= -->
-    <header>
-        <nav class="navbar">
 
-            <div class="logo">Sanjana</div>
+<header class="navbar">
+    <a href="#home" class="logo">SA<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#learning">Certifications</a>
+        <a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+</header>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#participation">Participation</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- ================= HOME ================= -->
-
-    <section class="home" id="home">
-
-        <div class="home-content">
-
-            <p class="small-title">HELLO, I'm</p>
-
-            <h1>Sanjana <span>Admane</span></h1>
-
-            <h2>B.Tech Information Technology Student</h2>
-
-            <p>
-                Passionate about technology, creativity and continuous learning.
-                I enjoy building projects, exploring new technologies and
-                participating in technical events.
+<main>
+    <!-- HOME -->
+    <section class="hero section" id="home">
+        <div class="hero-content">
+            <p class="eyebrow"><span class="status-dot"></span> IT ENGINEERING STUDENT</p>
+            <h1>Hi, I'm <span class="gradient-text">Sanjana</span><br>Admane<span class="accent">.</span></h1>
+            <h2>Building ideas into <span class="changing-text">digital experiences.</span></h2>
+            <p class="hero-description">
+                I'm an Information Technology engineering student passionate about
+                technology, creative problem-solving and building useful digital
+                solutions. I enjoy learning by creating projects and exploring new ideas.
             </p>
 
-            <div class="home-buttons">
+            <div class="hero-tags">
+                <span>Web Development</span>
+                <span>Python</span>
+                <span>React</span>
+                <span>Creative Design</span>
+            </div>
 
-                <a href="#projects" class="btn">View My Projects</a>
-                <a href="#contact" class="btn outline">Contact Me</a>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+                <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+            </div>
 
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/sanjana-admane-998253342/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://github.com/01Sanjana" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
         </div>
 
-        <div class="home-image">
-
-            <div class="image-circle">
-
-                <img src="sanjana.png" alt="Sanjana Admane">
-
+        <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="profile-card">
+                <div class="card-top">
+                    <span class="window-dot"></span>
+                    <span class="window-dot"></span>
+                    <span class="window-dot"></span>
+                    <span class="card-label">ABOUT.SANJANA</span>
+                </div>
+                <img src="sanjana.png" alt="Sanjana Admane" class="profile-image">
+                <p class="profile-greeting">Hello, world! 👋</p>
+                <h3>Sanjana Admane</h3>
+                <p class="profile-role">Learner · Developer · Creator</p>
+                <div class="code-line"><span>01</span> curiosity = True</div>
+                <div class="code-line"><span>02</span> skills = "always_growing"</div>
+                <div class="code-line"><span>03</span> build_something_great()</div>
+                <div class="profile-badge">✦ Turning ideas into reality</div>
             </div>
+            <div class="floating-chip chip-top">&lt;/&gt; Code</div>
+            <div class="floating-chip chip-bottom">✦ Creativity</div>
         </div>
-
+        <a href="#about" class="scroll-indicator">SCROLL TO EXPLORE ↓</a>
     </section>
 
-    <!-- ================= EDUCATION ================= -->
-
-    <section class="education section" id="education">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="education-card">
-
-            <div class="education-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-
-            <div>
-
-                <h3>Bachelor of Technology - Information Technology</h3>
-
-                <h4>St. Vincent Pallotti College of Engineering & Technology</h4>
-
-                <p>2024 - 2028</p>
-
-                <p>
-                    Currently pursuing B.Tech in Information Technology
-                    with an interest in programming, web development,
-                    data analytics and emerging technologies.
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2>Curious mind.<br><span class="gradient-text">Creative approach.</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="about-lead">
+                    I'm pursuing a B.Tech in Information Technology at St. Vincent
+                    Pallotti College of Engineering & Technology, Nagpur.
                 </p>
-
+                <p>
+                    I enjoy exploring how technology can solve real-world problems.
+                    From developing websites and Python applications to participating
+                    in hackathons and technical activities, I believe every project
+                    is an opportunity to learn something new.
+                </p>
+                <p>
+                    Beyond coding, I enjoy sketching, painting, creative design and
+                    working with student communities. I'm continuously improving
+                    my technical and communication skills.
+                </p>
+                <a href="#contact" class="text-link">Let's connect ↗</a>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card"><span class="stat-icon">⌘</span><h3>Build</h3><p>Practical projects and digital experiences</p></div>
+                <div class="stat-card"><span class="stat-icon">✦</span><h3>Explore</h3><p>New technologies and creative ideas</p></div>
+                <div class="stat-card"><span class="stat-icon">↗</span><h3>Grow</h3><p>Through collaboration and learning</p></div>
+                <div class="stat-card"><span class="stat-icon">♡</span><h3>Create</h3><p>With curiosity and purpose</p></div>
             </div>
         </div>
     </section>
 
-    <!-- ================= ACHIEVEMENTS ================= -->
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+        <div class="section-heading">
+            <p class="eyebrow">MY BACKGROUND</p>
+            <h2>Education & <span class="gradient-text">Learning</span></h2>
+        </div>
+        <div class="timeline">
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">Currently pursuing</span>
+                    <h3>B.Tech — Information Technology</h3>
+                    <p class="muted">St. Vincent Pallotti College of Engineering & Technology, Nagpur</p>
+                    <p>Coursework includes programming, databases, web development, algorithms and software engineering.</p>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                    <span class="timeline-date">Academic achievement</span>
+                    <h3>Class X — 94.80%</h3>
+                    <p class="muted">Late Devkibai Bang English Medium High School</p>
+                    <p>A strong academic foundation that continues to motivate my learning journey.</p>
+                </div>
+            </article>
+        </div>
+    </section>
 
-    <section class="achievements section" id="achievements">
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+        <div class="section-heading">
+            <p class="eyebrow">MY TOOLKIT</p>
+            <h2>Skills I'm <span class="gradient-text">building</span></h2>
+            <p class="section-description">Technologies I've practised in coursework and projects.</p>
+        </div>
+        <div class="skills-grid">
+            <article class="skill-card">
+                <div class="skill-icon">01</div>
+                <h3>Programming</h3>
+                <div class="skill-tags"><span>Python</span><span>C</span><span>C++</span></div>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon">02</div>
+                <h3>Frontend Development</h3>
+                <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon">03</div>
+                <h3>Backend & Databases</h3>
+                <div class="skill-tags"><span>Flask</span><span>SQLite</span><span>SQL</span><span>PostgreSQL</span></div>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon">04</div>
+                <h3>Tools & Design</h3>
+                <div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Canva</span></div>
+            </article>
+        </div>
+        <p class="small-note">Keep only the technologies you can confidently explain and demonstrate.</p>
+    </section>
 
-        <h2 class="section-title">Achievements & Recognition</h2>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="section-heading">
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Things I've <span class="gradient-text">created</span></h2>
+            <p class="section-description">College practicals, experiments and collaborative projects.</p>
+        </div>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+            <button class="filter-btn" data-filter="college">College Projects</button>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card" data-category="web college">
+                <div class="project-preview preview-purple">
+                    <span class="preview-number">PROJECT 01</span><span class="preview-symbol">✳</span><span class="preview-title">Web Showcase</span>
+                </div>
+                <div class="project-info">
+                    <p class="project-type">WEB DEVELOPMENT</p>
+                    <h3>My College Projects Showcase</h3>
+                    <p>A central website showcasing college practicals with responsive layouts and project navigation.</p>
+                    <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links">
+                        <a href="https://01sanjana.github.io/my_clg_projects/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        <a href="https://github.com/01Sanjana/my_clg_projects" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="python college">
+                <div class="project-preview preview-green">
+                    <span class="preview-number">PROJECT 02</span><span class="preview-symbol">🌱</span><span class="preview-title">AgriChain</span>
+                </div>
+                <div class="project-info">
+                    <p class="project-type">TEAM PROJECT · TEAM LEAD</p>
+                    <h3>AgriChain — Agri Assistant Bot</h3>
+                    <p>A Telegram-based agricultural assistant concept using weather information and farming resources.</p>
+                    <div class="skill-tags"><span>Python</span><span>Flask</span><span>Telegram API</span></div>
+                    <p class="project-note">Developed for a 24-hour hackathon final round.</p>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="web college">
+                <div class="project-preview preview-pink">
+                    <span class="preview-number">PROJECT 05</span><span class="preview-symbol">▣</span><span class="preview-title">Portfolio</span>
+                </div>
+                <div class="project-info">
+                    <p class="project-type">PERSONAL WEBSITE</p>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive portfolio presenting my background, achievements, skills and projects.</p>
+                    <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links">
+                        <a href="https://01sanjana.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        <a href="https://github.com/01Sanjana/my-portfolio" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+        <div class="section-heading">
+            <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+            <h2>Experience & <span class="gradient-text">Internships</span></h2>
+            <p class="section-description">Learning through practical development work and hands-on projects.</p>
+        </div>
+
+        <div class="experience-grid">
+            <article class="experience-card">
+                <div class="experience-top">
+                    <div class="experience-icon">01</div>
+                    <div>
+                        <p class="project-type">PYTHON DEVELOPMENT</p>
+                        <h3>Python Development Intern</h3>
+                        <p class="experience-company">Synent Technologies</p>
+                    </div>
+                </div>
+                <p class="experience-description">
+                    Internship experience in Python development and programming.
+                    Add the specific responsibilities, project details and dates
+                    from your LinkedIn experience entry here.
+                </p>
+                <div class="skill-tags"><span>Python</span><span>Development</span></div>
+            </article>
+
+            <article class="experience-card">
+                <div class="experience-top">
+                    <div class="experience-icon">02</div>
+                    <div>
+                        <p class="project-type">PYTHON PROGRAMMING</p>
+                        <h3>Python Programming Intern</h3>
+                        <p class="experience-company">Intern Alpha</p>
+                    </div>
+                </div>
+                <p class="experience-date">July 2026 – August 2026</p>
+                <p class="experience-description">
+                    Practised Python programming and developed a Tic-Tac-Toe game
+                    as part of the internship, strengthening programming logic
+                    and problem-solving skills.
+                </p>
+                <div class="skill-tags"><span>Python</span><span>Problem Solving</span><span>Game Logic</span></div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section achievements-section" id="achievements">
+        <div class="section-heading">
+            <p class="eyebrow">MILESTONES & RECOGNITION</p>
+            <h2>Achievements & <span class="gradient-text">Recognition</span></h2>
+        </div>
 
         <div class="achievement-grid">
-
-            <!-- GSA -->
-
-            <div class="achievement-card">
-
-                <div class="achievement-image">
-
-                    <img src="welcome_kit.png"
-                        alt="Google Student Ambassador Welcome Kit">
-
+            <!-- ONE CHESS CARD WITH ALL THREE IMAGES -->
+            <article class="achievement-card chess-achievement">
+                <div class="chess-gallery">
+                    <img src="chess1.jpeg" alt="College chess championship team" loading="lazy">
+                    <img src="chess2.jpeg" alt="Chess tournament team photograph" loading="lazy">
+                    <img src="news.jpeg" alt="Navbharat newspaper article about the college chess championship, 24 September 2026" loading="lazy">
                 </div>
-
                 <div class="achievement-content">
+                    <span class="achievement-label">SPORTS · TEAMWORK · RECOGNITION</span>
+                    <h3>Inter-College Chess Championship</h3>
+                    <p>
+                        Proud to be part of the chess journey at St. Vincent Pallotti
+                        College of Engineering & Technology. The college teams earned
+                        recognition in the inter-college chess competition, with the
+                        men's team winning the title and the women's team securing
+                        first place in their category.
+                    </p>
+                    <p class="project-note">Featured in Navbharat newspaper · 24 September 2026</p>
+                </div>
+            </article>
 
+            <article class="achievement-card">
+                <img src="welcome_kit.png" alt="Google Student Ambassador welcome kit" loading="lazy">
+                <div class="achievement-content">
+                    <span class="achievement-label">COMMUNITY & LEADERSHIP</span>
                     <h3>Google Student Ambassador</h3>
-                    <p>
-                        Selected as a Google Student Ambassador and
-                        actively involved in student community and
-                        technology-related activities.
-                    </p>
-                    <span>Google Student Ambassador</span>
+                    <p>Participating in student-focused technology engagement, campus activities and learning initiatives.</p>
                 </div>
-            </div>
+            </article>
 
-            <!-- Chess -->
-
-            <div class="achievement-card">
-
-                <div class="achievement-image chess-images">
-
-                    <img src="chess1.jpeg" alt="Chess participation">
-                    <img src="chess2.jpeg" alt="Chess achievement">
-
-                </div>
-
+            <article class="achievement-card">
+                <img src="imprentia.png" alt="Imprentia recognition" loading="lazy">
                 <div class="achievement-content">
-                    <h3>University Chess Player</h3>
-                    <p>
-                        Participated in university-level chess activities,
-                        representing the college {secured 2nd rank}and developing strategic
-                        thinking and competitive skills.
-                    </p>
-                    <span>University Level</span>
+                    <span class="achievement-label">RECOGNITION</span>
+                    <h3>Imprentia</h3>
+                    <p>A recognition milestone from my college journey.</p>
                 </div>
-            </div>
-
-            <!-- Imprentia -->
-
-            <div class="achievement-card">
-
-                <div class="achievement-image">
-                    <img src="imprentia.png"
-                        alt="Imprentia Recognition">
-                </div>
-
-                <div class="achievement-content">
-
-                    <h3>Imprentia Recognition</h3>
-                    <p>
-                        Recognized for participation and contribution
-                        in Imprentia activities.
-                    </p>
-                    <span>Recognition</span>
-
-                </div>
-            </div>
+            </article>
         </div>
     </section>
 
-    <!-- ================= SKILLS ================= -->
-
-    <section class="skills section" id="skills">
-
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill">
-                <i class="fa-brands fa-python"></i>
-                <h3>Python</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-solid fa-code"></i>
-                <h3>C</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-solid fa-code"></i>
-                <h3>C++</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-brands fa-html5"></i>
-                <h3>HTML</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-brands fa-css3-alt"></i>
-                <h3>CSS</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-solid fa-database"></i>
-                <h3>VScode</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-brands fa-git-alt"></i>
-                <h3>Git</h3>
-            </div>
-
-            <div class="skill">
-                <i class="fa-solid fa-palette"></i>
-                <h3>Canva</h3>
-            </div>
-
+   
+    <!-- CERTIFICATIONS & LEARNING -->
+    <section class="section" id="learning">
+        <div class="section-heading">
+            <p class="eyebrow">MILESTONES & CONTINUOUS LEARNING</p>
+            <h2>Internships & <span class="gradient-text">Certifications</span></h2>
+            <p class="section-description">
+                Certificates and learning experiences from my technical journey.
+            </p>
         </div>
-    </section>
 
-    <!-- ================= PROJECTS ================= -->
+        <h3 class="certificate-category">Internship Certificates</h3>
 
-    <section class="projects section" id="projects">
-
-        <h2 class="section-title">Projects</h2>
-
-        <div class="project-grid">
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-city"></i>
+        <div class="certificate-grid">
+            <article class="certificate-card">
+                <a href="synent.jpeg" target="_blank" rel="noopener noreferrer">
+                    <img src="synent.jpeg"
+                         alt="Synent Technologies internship certificate"
+                         loading="lazy">
+                </a>
+                <div class="certificate-info">
+                    <p class="project-type">INTERNSHIP</p>
+                    <h3>Python Development Intern</h3>
+                    <p class="certificate-company">Synent Technologies</p>
+                    <a href="synent.jpeg" target="_blank" rel="noopener noreferrer"
+                       class="certificate-link">View Certificate ↗</a>
                 </div>
+            </article>
 
-                <h3>Smart Citizen Reporting System</h3>
-
-                <p>
-                    A platform designed to help citizens report
-                    civic issues and improve communication between
-                    citizens and authorities.
-                </p>
-
-                <div class="tags">
-                    <span>Python</span>
-                    <span>Web</span>
-                    <span>AI/ML</span>
+            <article class="certificate-card">
+                <a href="alfa.jpeg" target="_blank" rel="noopener noreferrer">
+                    <img src="alfa.jpeg"
+                         alt="Intern Alpha internship certificate"
+                         loading="lazy">
+                </a>
+                <div class="certificate-info">
+                    <p class="project-type">INTERNSHIP</p>
+                    <h3>Python Programming Intern</h3>
+                    <p class="certificate-company">Intern Alpha</p>
+                    <a href="alfa.jpeg" target="_blank" rel="noopener noreferrer"
+                       class="certificate-link">View Certificate ↗</a>
                 </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-book"></i>
-                </div>
-
-                <h3>Smart Library Management System</h3>
-
-                <p>
-                    A library management project demonstrating
-                    data structures such as linked lists, stacks
-                    and queues.
-                </p>
-
-                <div class="tags">
-                    <span>C</span>
-                    <span>Data Structures</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-icon">
-                    <i class="fa-solid fa-robot"></i>
-                </div>
-
-                <h3>AgriChain</h3>
-
-                <p>
-                    A Telegram-based agricultural assistant project
-                    designed to provide useful agricultural support
-                    through a chatbot interface.
-                </p>
-
-                <div class="tags">
-                    <span>Python</span>
-                    <span>Telegram Bot</span>
-                </div>
-
-            </div>
+            </article>
         </div>
-    </section>
 
-    <!-- ================= PARTICIPATION ================= -->
+        <h3 class="certificate-category">Other Certifications</h3>
 
-    <section class="participation section" id="participation">
-
-        <h2 class="section-title">Participation & Activities</h2>
-
-        <div class="timeline">
-
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>Logo Making Competition</h3>
-
-                    <p>
-                        I was proud to stand among the Top 3 
-                        Where I showcased my creativity with my original logo designs.
-                    </p>
-
-                    <span>Participation & Qualified as top 3</span>
-
+        <div class="learning-grid">
+            <article class="learning-card">
+                <span class="learning-icon">01</span>
+                <div>
+                    <p class="project-type">COURSERA</p>
+                    <h3>Python for Data Science and AI</h3>
+                    <p>Learning Python concepts used in data science and AI applications.</p>
                 </div>
-            </div>
+            </article>
 
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>HacKronyX</h3>
-
-                    <p>
-                        Participated in the HacKronyX technical
-                        event and gained practical experience.
-                    </p>
-
-                    <span>Certificate of Participation</span>
-
+            <article class="learning-card">
+                <span class="learning-icon">02</span>
+                <div>
+                    <p class="project-type">ORACLE</p>
+                    <h3>Cloud Infrastructure AI Foundations</h3>
+                    <p>AI foundations learning through the Race to Certification initiative.</p>
                 </div>
-            </div>
+            </article>
 
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>SITNovate 2.0 Hackathon 2026</h3>
-
-                    <p>
-                        As the Team Leader, me and my team led the development of a 24-hour project — a Telegram-based Agri Assistant Bot 🌾
-                        ✨AGRICHAIN <- chatbot available at telegram !
-                    </p>
-
-                    <span>Participation & Qualified as top 30 teams</span>
-
+            <article class="learning-card">
+                <span class="learning-icon">03</span>
+                <div>
+                    <p class="project-type">CODETANTRA</p>
+                    <h3>Object-Oriented Programming</h3>
+                    <p>Learning object-oriented programming concepts.</p>
                 </div>
-            </div>
+            </article>
+
+            <article class="learning-card">
+                <span class="learning-icon">04</span>
+                <div>
+                    <p class="project-type">NPTEL</p>
+                    <h3>Soft Skills</h3>
+                    <p>Professional communication and soft skills learning.</p>
+                </div>
+            </article>
         </div>
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section class="contact section" id="contact">
-
-        <h2 class="section-title">Let's Connect</h2>
-
-        <p>
-            Interested in technology, learning and new opportunities.
-            Feel free to connect with me.
+        <p class="small-note">
+            Keep the certification titles consistent with your actual certificates.
         </p>
-
-        <div class="contact-container">
-
-            <a href="mailto:your-email@gmail.com" class="contact-card">
-
-                <i class="fa-solid fa-envelope"></i>
-
-                <div>
-                    <h3>Email</h3>
-                    <p>Contact Me</p>
-                </div>
-
-            </a>
-
-            <a href="https://www.linkedin.com/in/sanjana-admane-998253342/"
-                target="_blank"
-                class="contact-card">
-
-                <i class="fa-brands fa-linkedin"></i>
-
-                <div>
-                    <h3>LinkedIn</h3>
-                    <p>View Profile</p>
-                </div>
-            </a>
-
-            <a href="https://github.com/"
-                target="_blank"
-                class="contact-card">
-
-                <i class="fa-brands fa-github"></i>
-
-                <div>
-                    <h3>GitHub</h3>
-                    <p>View Projects</p>
-                </div>
-
-            </a>
-        </div>
     </section>
 
-    <!-- ================= FOOTER ================= -->
 
-    <footer>
-        <p>© 2026 Sanjana Admane | Personal Portfolio</p>
-    </footer>
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="contact-panel">
+            <p class="eyebrow">HAVE AN IDEA?</p>
+            <h2>Let's create something<br><span class="gradient-text">meaningful.</span></h2>
+            <p>
+                I'm happy to connect with fellow learners, collaborate on projects
+                and explore opportunities to grow in technology.
+            </p>
+            <div class="contact-buttons">
+                <a class="btn btn-primary" href="https://www.linkedin.com/in/sanjana-admane-998253342/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/01Sanjana" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
+            </div>
+            <p class="email-placeholder">Email: <span>Replace with your professional email</span></p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#home" class="logo">SA<span>.</span></a>
+    <p>Designed & built with curiosity by Sanjana Admane.</p>
+    <p class="footer-copy">© <span id="year"></span> Sanjana Admane</p>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navMenu.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    navMenu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            filterButtons.forEach(item => item.classList.remove("active"));
+            button.classList.add("active");
+            const filter = button.dataset.filter;
+
+            projectCards.forEach(card => {
+                const categories = card.dataset.category.split(" ");
+                card.hidden = filter !== "all" && !categories.includes(filter);
+            });
+        });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+        backToTop.classList.toggle("visible", window.scrollY > 400);
+    });
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+</script>
 
 </body>
 </html>
